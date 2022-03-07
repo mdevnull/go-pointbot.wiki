@@ -1,6 +1,4 @@
-# Commands
-
-## Public commands
+# Public commands
 
 `!points`
 
@@ -12,7 +10,7 @@ Show your current points
 
 Send some points to given username
 
-## Broadcaster Only Commands
+# Broadcaster Only Commands
 
 `!so <username>`
 
