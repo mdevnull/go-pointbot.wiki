@@ -10,6 +10,12 @@ Show your current points
 
 Send some points to given username
 
+---
+
+`!bet <amount> [option]`
+
+Place a bet. If broadcaster provided options you need to also add one option from the selection
+
 # Broadcaster Only Commands
 
 `!so <username>`
@@ -24,6 +30,51 @@ Set the points-per-chat value.
 
 ---
 
+`!betting start <time> <method> [...options]`
+
+Start a bet. Time in seconds that viewers can place bets. You need to provide a method that is either "pool" or "multi".
+* pool - Split the points betting and lost among the winners according to points wagered.
+* multi - Just 2x any winnings.
+
+If no options are given viewers can bet on themself ( e.g. for stream games or whatever ) 
+
+The bot will notify if the bet is closed but the broadcaster will have to end it with a result after that.
+
+---
+
+`!betting end <option>`
+
+Ends the currently running bet. If you started the bet with options enter a valid option here as well.
+If no option was provided enter the viewer username that won. 
+
+**No check for correct spelling so watch out!**
+
+---
+
+`!betting cancel`
+
+Cancel a running bet
+
+---
+
+`!points get <username>`
+
+Show current point score of user.
+
+---
+
 `!points add <username> <points>`
 
 Add given points to user.
+
+---
+
+`!points sub <username> <points>`
+
+Removes points from user.
+
+---
+
+`!points del <username>`
+
+Removes all points from user.
