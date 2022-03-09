@@ -16,6 +16,12 @@ Send some points to given username
 
 Place a bet. If broadcaster provided options you need to also add one option from the selection
 
+---
+
+`!stopwatch`
+
+Starts and stops a user specific stopwatch
+
 # Broadcaster Only Commands
 
 `!so <username>`
@@ -29,6 +35,13 @@ Shoutout to username with a description of their last stream with category and t
 Set the points-per-chat value.
 
 ---
+
+`!ffc <command> <1|0>`
+
+Enabled or disables a command.
+E.g. `!ffc points 0` would disable all the `!points` commands
+
+## Betting
 
 `!betting start <time> <method> [...options]`
 
@@ -56,6 +69,8 @@ If no option was provided enter the viewer username that won.
 Cancel a running bet
 
 ---
+
+## Points
 
 `!points get <username>`
 
